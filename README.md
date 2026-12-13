@@ -1,8 +1,6 @@
 # 🧑‍💻 Face Mesh Detection with MediaPipe
  
-<p align="center">
-<img src="resources/annotated_image.png" width="600">
-</p>
+
 <!-- TODO: replace with your annotated photo (the annotated_image.png output). Optional: add a GIF of the annotated video. -->
  
 > **Computer Vision · MediaPipe · OpenCV · Python**
